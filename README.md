@@ -1,6 +1,6 @@
-# Persona Policies
+# Persona Policies 
 
-> Check out our paper: **[Beyond Cooperative Simulators: Generating Realistic User Personas for Robust Evaluation of LLM Agents](https://arxiv.org/abs/2605.12894)**
+> Check out our paper (🎉 Accepted to ICLR 2027!): **[Beyond Cooperative Simulators: Generating Realistic User Personas for Robust Evaluation of LLM Agents](https://arxiv.org/abs/2605.12894)** 
 
 **Persona Policies (PPol)** is a Python framework for evolving realistic, diverse user-simulator personas for LLM agent benchmarks. It is a plug-and-play overlay that injects behavioral variation into user simulators *without* changing task goals, rewards, or environment state.
 
@@ -8,7 +8,7 @@
 pip install ppol
 ```
 
-## What it does
+## Overview
 
 LLM-based user simulators (τ²-bench, ColBench, etc.) tend to be overly cooperative and homogeneous — a behavioral gap relative to real users. PPol closes the gap by:
 
